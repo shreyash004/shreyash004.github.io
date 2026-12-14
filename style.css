@@ -1,0 +1,20 @@
+:root { --ink:#1b1f3b; --muted:#5b6078; --brand:#283593; --gold:#ffc107; --bg:#f7f8fc; --card:#fff; --line:#e3e5f0; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Noto Sans", "Nirmala UI", system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+header { background:var(--brand); color:#fff; padding:28px 20px; }
+header .wrap { display:block; }
+header img { width:56px; height:56px; border-radius:14px; }
+header h1 { margin:0; font-size:1.4rem; }
+header p { margin:2px 0 0; opacity:.85; }
+.wrap { max-width:780px; margin:0 auto; }
+main { padding:24px 20px 48px; }
+section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 24px; margin-bottom:18px; }
+h2 { font-size:1.15rem; margin:0 0 8px; color:var(--brand); }
+h3 { font-size:1rem; margin:18px 0 4px; }
+ul { padding-left:20px; }
+.muted { color:var(--muted); font-size:.92rem; }
+.notice { border-left:4px solid var(--gold); background:#fff8e1; }
+nav a, a { color:var(--brand); }
+nav { margin:12px 0 0; display:flex; gap:16px; flex-wrap:wrap; }
+nav a { color:#fff; opacity:.9; }
+footer { text-align:center; color:var(--muted); font-size:.85rem; padding:0 20px 32px; }
