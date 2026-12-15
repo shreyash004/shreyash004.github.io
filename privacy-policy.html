@@ -16,7 +16,7 @@
 </div></header>
 
 <main class="wrap">
-<p class="muted">Effective date: 14 December 2026</p>
+<p class="muted">Effective date: 15 December 2026</p>
 
 <section class="notice">
   <h2>Summary</h2>
@@ -39,13 +39,16 @@
   <h3>a) Account (optional)</h3>
   <p>If you log in with Google, we receive your name and email address. If you log in with your mobile number, we receive your phone number (an OTP is sent by SMS). Login is handled by Google Firebase Authentication.</p>
   <h3>b) Your progress</h3>
-  <p>Quiz scores, answers, streak, saved questions, chosen exam and language. These are stored on your phone. If you log in, scores and streak are also saved in Google Firebase (Cloud Firestore) so you keep them when you change phones.</p>
+  <p>Quiz scores, answers, streak, saved questions, chosen exam and language. These are stored on your phone. If you log in, your quiz history, scores, streak, daily goal, saved questions and which questions you got right or wrong are also saved in Google Firebase (Cloud Firestore) so you keep them when you change phones. If several people log in on one phone, each account's progress is kept separately.</p>
   <h3>c) Usage and crash data</h3>
   <p>Google Firebase Analytics records how the app is used (for example, screens opened and quizzes finished) with an app-instance identifier. Firebase Crashlytics records crash reports with device model, Android version and the error. We use this only to improve the app.</p>
   <h3>d) Advertising</h3>
   <p>Free users see ads from Google AdMob. AdMob may collect your device's advertising ID, IP address, approximate location and information about ad interactions to show and measure ads, and personalised ads where the law allows. Where required by law, the app asks for your consent first, and you can change it in <i>Profile → Ad privacy choices</i>. Premium users see no ads.</p>
-  <h3>e) Purchases</h3>
-  <p>Subscriptions are processed by Google Play. We never see your card or UPI details. We receive a purchase record (which plan, when, and whether it is active), handled through RevenueCat, to unlock Premium.</p>
+  <h3>e) Daily reminder</h3>
+  <p>If you turn on the daily reminder, the notification is created on your phone. The reminder time stays on your phone and is not sent to us.</p>
+
+  <h3>f) Purchases</h3>
+  <p>Subscriptions are processed by Google Play. We never see your card or UPI details. The app asks Google Play on your phone whether a subscription is active, to unlock Premium. We do not store your purchases on a server.</p>
 </section>
 
 <section>
@@ -64,7 +67,6 @@
     <li>Google Firebase (login, database, analytics, crash reports): <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
     <li>Google AdMob (ads): <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
     <li>Google Play (payments): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
-    <li>RevenueCat (subscription status): <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
   </ul>
   <p>We may also disclose information if required by law. We do not sell personal data.</p>
 </section>
@@ -81,7 +83,7 @@
     <li>In the app: <i>Profile → Delete my account</i>, or</li>
     <li>By email request: see <a href="delete-account.html">Delete your account</a>.</li>
   </ul>
-  <p>Progress stored only on your phone is removed when you uninstall the app or clear its data. Deleting your account does not cancel a subscription; cancel it in Google Play.</p>
+  <p>Deleting your account in the app also removes that account's progress from the phone. Other progress stored only on your phone is removed when you uninstall the app or clear its data. Deleting your account does not cancel a subscription; cancel it in Google Play.</p>
 </section>
 
 <section>
