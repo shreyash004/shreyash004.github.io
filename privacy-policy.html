@@ -16,7 +16,7 @@
 </div></header>
 
 <main class="wrap">
-<p class="muted">Effective date: 15 December 2026</p>
+<p class="muted">Effective date: 16 December 2026</p>
 
 <section class="notice">
   <h2>Summary</h2>
@@ -47,7 +47,12 @@
   <h3>e) Daily reminder</h3>
   <p>If you turn on the daily reminder, the notification is created on your phone. The reminder time stays on your phone and is not sent to us.</p>
 
-  <h3>f) Purchases</h3>
+  <h3>f) Sunday live test (if you log in and take it)</h3>
+  <p>Your first try at each live test is saved in Cloud Firestore with your score, number of right and wrong answers, time taken and the exam, under your account's ID. No name, email or phone number is saved with it. Other students' apps only count results to show ranks; they cannot see who you are.</p>
+  <h3>g) Invite a friend (if you use it)</h3>
+  <p>When you open <i>Invite friends</i>, the app makes a 6-letter invite code linked to your account's ID. When a friend enters your code, a record with the code, your account's ID and the date is saved under your friend's account, so both of you get free Premium days. No names, emails or phone numbers are saved in it. You see only how many friends joined.</p>
+
+  <h3>h) Purchases</h3>
   <p>Subscriptions are processed by Google Play. We never see your card or UPI details. The app asks Google Play on your phone whether a subscription is active, to unlock Premium. We do not store your purchases on a server.</p>
 </section>
 
@@ -73,7 +78,7 @@
 
 <section>
   <h2>5. Security and storage</h2>
-  <p>Data is sent over encrypted connections (HTTPS) and stored by Google Firebase. Each user can read only their own data.</p>
+  <p>Data is sent over encrypted connections (HTTPS) and stored by Google Firebase. Each user can read only their own data. The only exceptions are live-test results, which apps may count (without names) to show ranks, and invite codes, which can be looked up one at a time to check a code.</p>
 </section>
 
 <section>
@@ -83,7 +88,7 @@
     <li>In the app: <i>Profile → Delete my account</i>, or</li>
     <li>By email request: see <a href="delete-account.html">Delete your account</a>.</li>
   </ul>
-  <p>Deleting your account in the app also removes that account's progress from the phone. Other progress stored only on your phone is removed when you uninstall the app or clear its data. Deleting your account does not cancel a subscription; cancel it in Google Play.</p>
+  <p>Deleting your account in the app also removes that account's progress from the phone. Other progress stored only on your phone is removed when you uninstall the app or clear its data. Deleting your account does not cancel a subscription; cancel it in Google Play. It also deletes your live-test results and your invite code. If you joined with a friend's code, the record of that is kept without your friend's ID or the code, only so the same account cannot use a code twice.</p>
 </section>
 
 <section>
@@ -101,6 +106,7 @@
   <ul>
     <li>लॉग इन न करताही अ‍ॅप वापरता येते. लॉग इन ऐच्छिक आहे.</li>
     <li>आम्ही फक्त आवश्यक माहिती घेतो: लॉग इन केल्यास नाव/ईमेल किंवा मोबाईल नंबर, तुमची सराव प्रगती, अ‍ॅप वापर व क्रॅश माहिती, आणि जाहिरातींसाठी Google AdMob वापरत असलेली माहिती.</li>
+    <li>रविवारची लाईव्ह टेस्ट व मित्रांना आमंत्रण यांसाठी गुण, वेळ व आमंत्रण कोड तुमच्या खात्याच्या आयडीसह साठवले जातात; त्यासोबत नाव, ईमेल किंवा फोन नंबर साठवला जात नाही.</li>
     <li>आम्ही तुमची वैयक्तिक माहिती विकत नाही.</li>
     <li>खाते व ऑनलाइन माहिती केव्हाही हटवता येते: अ‍ॅपमध्ये <i>प्रोफाइल → माझे खाते हटवा</i>, किंवा <a href="delete-account.html">ही पद्धत</a> वापरा.</li>
     <li>हे सरकारी अ‍ॅप नाही; MPSC किंवा महाराष्ट्र पोलीस यांच्याशी संबंधित नाही.</li>
