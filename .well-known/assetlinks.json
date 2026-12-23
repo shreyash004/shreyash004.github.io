@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.mahaprep.exam_prep",
+   "sha256_cert_fingerprints": [
+    "DF:89:33:B8:04:11:88:83:B5:A4:CD:1E:4A:7E:7A:BE:77:91:70:C5:13:39:2F:27:CD:E9:6B:FF:D2:95:CF:1F"
+   ]
+  }
+ }
+]

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Can you beat me? | Maha Exam Prep</title>
+<meta property="og:title" content="Can you beat me? · तुम्ही माझ्यापुढे जाऊ शकता का?">
+<meta property="og:description" content="Same questions for both. महा परीक्षा तयारी ॲपवर तेच प्रश्न सोडवा.">
+<meta property="og:image" content="https://shreyash004.github.io/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div style="display:flex;align-items:center;gap:16px">
+    <a href="index.html"><img src="icon.png" alt="Maha Exam Prep"></a>
+    <div><h1>Maha Exam Prep</h1><p>महा परीक्षा तयारी · आव्हान</p></div>
+  </div>
+  <nav><a href="index.html">All exams</a><a href="privacy-policy.html">Privacy policy</a></nav>
+</div></header>
+<main class="wrap">
+<section style="text-align:center">
+  <h1 class="page" id="title"></h1>
+  <p id="score" class="big"></p>
+  <p id="same"></p>
+  <p class="play"><a class="button" id="open" href="#"></a></p>
+  <h2 id="noapp"></h2>
+  <p id="steps"></p>
+  <p class="play" id="store"></p>
+</section>
+</main>
+<footer>© 2026 Maha Exam Prep</footer>
+<script>
+(function () {
+  var LIVE = false, STORE = 'https://play.google.com/store/apps/details?id=com.mahaprep.exam_prep&referrer=utm_source%3Dchallenge%26utm_campaign%3Dfriend';
+  var p = new URLSearchParams(location.search), mr = p.get('l') !== 'en';
+  var ids = (p.get('q') || '').split('.').filter(Boolean), score = Number(p.get('s'));
+  var ok = ids.length > 0 && ids.length <= 20 && /^\d{1,2}$/.test(p.get('s') || '') && score <= ids.length;
+  function n(x) { return mr ? String(x).replace(/[0-9]/g, function (d) { return '०१२३४५६७८९'[d]; }) : String(x); }
+  function put(id, text) { document.getElementById(id).textContent = text; }
+  document.documentElement.lang = mr ? 'mr' : 'en';
+  put('title', mr ? 'तुम्ही माझ्यापुढे जाऊ शकता का?' : 'Can you beat me?');
+  if (ok) {
+    put('score', n(score) + ' / ' + n(ids.length));
+    put('same', mr ? 'तुम्हाला तेच ' + n(ids.length) + ' प्रश्न मिळतील.' : 'You get the same ' + ids.length + ' questions.');
+    var a = document.getElementById('open');
+    a.textContent = mr ? 'ॲपमध्ये सुरू करा' : 'Start in the app';
+    a.href = 'intent://' + location.host + location.pathname + location.search +
+      '#Intent;scheme=https;package=com.mahaprep.exam_prep;' +
+      (LIVE ? 'S.browser_fallback_url=' + encodeURIComponent(STORE) + ';' : '') + 'end';
+  } else {
+    put('same', mr ? 'ही लिंक अपूर्ण आहे. मित्राला ती पुन्हा पाठवायला सांगा.' : 'This link is not complete. Ask your friend to send it again.');
+    document.getElementById('open').parentNode.remove();
+  }
+  put('noapp', mr ? 'ॲप नाही?' : 'No app yet?');
+  if (LIVE) {
+    put('steps', mr ? '१. ॲप मोफत घ्या. २. मग मित्राची लिंक पुन्हा उघडा.' : "1. Get the free app. 2. Then open your friend's link again.");
+    var b = document.createElement('a');
+    b.className = 'button'; b.href = STORE; b.textContent = mr ? 'Google Play वरून घ्या' : 'Get it on Google Play';
+    document.getElementById('store').appendChild(b);
+  } else {
+    put('steps', mr ? 'ॲप लवकरच Google Play वर येत आहे.' : 'The app is coming soon on Google Play.');
+  }
+})();
+</script>
+</body>
+</html>
