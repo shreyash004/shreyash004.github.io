@@ -7,7 +7,10 @@
    "namespace": "android_app",
    "package_name": "com.mahaprep.exam_prep",
    "sha256_cert_fingerprints": [
-    "DF:89:33:B8:04:11:88:83:B5:A4:CD:1E:4A:7E:7A:BE:77:91:70:C5:13:39:2F:27:CD:E9:6B:FF:D2:95:CF:1F"
+    "DF:89:33:B8:04:11:88:83:B5:A4:CD:1E:4A:7E:7A:BE:77:91:70:C5:13:39:2F:27:CD:E9:6B:FF:D2:95:CF:1F",
+    "DF:1F:9B:2B:C9:CF:D7:E6:2B:4F:1C:F2:79:A4:F7:96:9D:3A:84:82:4F:EA:A6:D7:32:E7:75:DC:B5:F7:F6:7B",
+    "06:1F:34:36:53:0B:C5:12:62:7F:01:D6:29:F2:8F:9A:E5:1F:5E:5C:03:F8:C6:2F:B3:CB:EB:CF:26:87:66:04",
+    "1E:FA:5B:B4:A9:79:B6:C9:EF:EB:2B:EE:2A:EB:48:AF:0B:27:CE:BF:73:B9:4A:CE:5A:A1:6C:0C:1F:40:6B:81"
    ]
   }
  }
