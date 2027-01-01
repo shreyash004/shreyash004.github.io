@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५: गुण तपासा | MPSC Group C Combined Prelim 2025 score | Maha Exam Prep</title>
+<meta name="description" content="एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५: तुमची उत्तरे भरा आणि अधिकृत उत्तरतालिकेनुसार गुण लगेच पहा. मोफत, लॉगिन नको.">
+<link rel="canonical" href="https://shreyash004.github.io/mpsc-group-c-2025-score.html">
+<meta property="og:title" content="एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५: गुण तपासा">
+<meta property="og:description" content="एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५: तुमची उत्तरे भरा आणि अधिकृत उत्तरतालिकेनुसार गुण लगेच पहा. मोफत, लॉगिन नको.">
+<meta property="og:url" content="https://shreyash004.github.io/mpsc-group-c-2025-score.html">
+<meta property="og:image" content="https://shreyash004.github.io/icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.pick { display:flex; gap:10px; margin:8px 0; }
+.pick button, .row button, .plain { font:inherit; cursor:pointer; border:1px solid #9aa0bd; background:#fff; color:var(--ink); }
+.pick button { flex:1; min-height:48px; border-radius:12px; font-weight:700; font-size:1.1rem; }
+.row { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:6px 0; border-top:1px solid var(--line); scroll-margin:90px; }
+.row b { min-width:2.6em; }
+.row div { display:flex; gap:8px; }
+.row button { width:46px; height:46px; border-radius:50%; font-weight:600; }
+button[aria-pressed=true] { background:var(--brand); border-color:var(--brand); color:#fff; }
+button:focus-visible { outline:3px solid var(--gold); outline-offset:1px; }
+.row.ok button.key { background:#2e7d32; border-color:#2e7d32; color:#fff; }
+.row.bad button[aria-pressed=true] { background:#c62828; border-color:#c62828; }
+.row.bad button.key, .row.skip button.key { border:3px solid #2e7d32; }
+.row.off { opacity:.6; }
+.row .tag { width:5.2em; font-size:.85rem; color:var(--muted); text-align:right; }
+.bar { position:sticky; bottom:0; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 -2px 12px rgba(27,31,59,.12); }
+.bar .button, #result .button { border:0; font:inherit; font-weight:600; cursor:pointer; }
+.plain { border-radius:10px; padding:8px 14px; }
+.cells { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:12px 0; }
+.cells div { border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+.cells b { display:block; font-size:1.3rem; }
+.links { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+.lang { float:right; }
+[hidden] { display:none !important; }
+@media (max-width:360px) { .row button { width:42px; height:42px; } .row div { gap:5px; } .row .tag { width:4.4em; } section { padding:16px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div style="display:flex;align-items:center;gap:16px">
+    <a href="index.html"><img src="icon.png" alt="Maha Exam Prep"></a>
+    <div><h1>Maha Exam Prep</h1><p>महा परीक्षा तयारी · गुण तपासा</p></div>
+  </div>
+  <nav><a href="index.html">All exams</a><a href="privacy-policy.html">Privacy policy</a></nav>
+</div></header>
+<main class="wrap">
+<section>
+  <button class="plain lang" id="lang" type="button">English</button>
+  <h1 class="page" id="name">एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५</h1>
+  <p class="sub" id="sub">परीक्षा: ११ जानेवारी २०२६ · जाहिरात क्र. 124/2025</p>
+  <p id="intro">एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५: तुमची उत्तरे भरा आणि अधिकृत उत्तरतालिकेनुसार गुण लगेच पहा. मोफत, लॉगिन नको.</p>
+  <noscript><p>हे पान वापरण्यासाठी JavaScript सुरू करा. Please turn on JavaScript.</p></noscript>
+  <h2 id="setTitle">तुमचा प्रश्नपुस्तिका संच निवडा</h2>
+  <div class="pick" id="sets" role="group" aria-labelledby="setTitle"></div>
+  <p class="muted" id="setHelp"></p>
+</section>
+<section id="result" tabindex="-1" hidden aria-live="polite">
+  <h2 id="resTitle"></h2>
+  <p class="big" id="marks"></p>
+  <div class="cells" id="cells"></div>
+  <p class="muted" id="resNote"></p>
+  <div class="links"><button class="button" id="share" type="button"></button>
+  <a class="button" id="app" href="https://play.google.com/store/apps/details?id=com.mahaprep.exam_prep&amp;referrer=utm_source%3Dscore%26utm_campaign%3Dmpsc-group-c-2025"></a></div>
+  <p class="muted" id="appNote"></p>
+</section>
+<section id="sheet" hidden>
+  <h2 id="sheetTitle"></h2>
+  <p class="muted" id="sheetHelp"></p>
+  <div id="rows"></div>
+  <p><button class="plain" id="clear" type="button"></button></p>
+</section>
+<div class="bar" id="bar" hidden><span id="count"></span><button class="button" id="go" type="button"></button></div>
+<section style="margin-top:18px">
+  <h2 id="offTitle"></h2>
+  <ul><li><a href="https://mpsc.gov.in/prev_que_papers/9" id="offPaper"></a></li><li><a href="https://mpsc.gov.in/answer_keys_of_examinations/45" id="offKey"></a></li></ul>
+  <p class="muted" id="offHelp"></p>
+</section>
+<section class="notice">
+  <h2>हे एमपीएससीचे संकेतस्थळ नाही · Not an MPSC website</h2>
+  <p lang="mr">हे पान महा परीक्षा तयारी या खासगी ॲपने सरावासाठी बनवले आहे. येथील गुण अंदाजे आहेत; अंतिम निकाल फक्त एमपीएससी जाहीर करते.</p>
+  <p lang="en">Made by Maha Exam Prep, a private app. The score here is an estimate. Only MPSC declares the real result.</p>
+  <p class="muted" lang="mr">तुमची उत्तरे फक्त तुमच्या फोनमध्ये राहतात. ती आम्हाला पाठवली जात नाहीत. · Your answers stay on your phone and are not sent to us.</p>
+</section>
+</main>
+<footer>© 2026 Maha Exam Prep · <a href="mailto:mahaexamprep.help@gmail.com">mahaexamprep.help@gmail.com</a></footer>
+<script>
+(function () {
+  var P = {"id": "mpsc-group-c-2025", "n": 100, "neg": 0.25, "key": {"kind": "final", "date": "2026-03-05", "sets": {"A": "1443214212413221332#12322434232114143112123231133343123133211334112341244212413232422123434344222222", "B": "43214212143221332#4114112322434232133343112123231134143123133211323112442424132142212343324422222243", "C": "4212142143332#41213234232114122412323231133312143133211334123143131224124441221323433221422222432244", "D": "12424314212#3332412132134212314122431123243133312111333243134123123112442424132143234232212222444322"}}, "mr": "एमपीएससी गट-क संयुक्त पूर्व परीक्षा २०२५", "en": "MPSC Group C Combined Prelim 2025", "url": "https://shreyash004.github.io/mpsc-group-c-2025-score.html", "advt": "124/2025"};
+  var KEY = P.key, STORE_KEY = 'score-' + P.id, $ = function (id) { return document.getElementById(id); };
+  var state = { set: null, a: {}, lang: 'mr' }, shown = false;
+  try { var old = JSON.parse(localStorage.getItem(STORE_KEY)); if (old && old.a) state = old; } catch (e) {}
+  function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); return true; } catch (e) { return false; } }
+  function mr() { return state.lang !== 'en'; }
+  function t(m, e) { return mr() ? m : e; }
+  function n(x) { return mr() ? String(x).replace(/[0-9]/g, function (d) { return '०१२३४५६७८९'[d]; }) : String(x); }
+  function count() { return Object.keys(state.a).length; }
+  function calc() {
+    var k = KEY.sets[state.set], r = { ok: 0, bad: 0, skip: 0, off: 0 };
+    for (var q = 1; q <= P.n; q++) {
+      var c = k[q - 1], a = state.a[q];
+      if (c === '#') r.off++; else if (!a) r.skip++; else if (String(a) === c) r.ok++; else r.bad++;
+    }
+    r.marks = Math.round((r.ok - r.bad * P.neg) * 100) / 100;
+    r.max = P.n - r.off;
+    return r;
+  }
+  function paint(row, q) {
+    var a = state.a[q], c = KEY && shown && state.set ? KEY.sets[state.set][q - 1] : null;
+    row.className = 'row' + (c === null ? '' : c === '#' ? ' off' : !a ? ' skip' : String(a) === c ? ' ok' : ' bad');
+    row.querySelectorAll('button').forEach(function (b, i) {
+      b.setAttribute('aria-pressed', a === i + 1 ? 'true' : 'false');
+      b.textContent = n(i + 1);
+      b.className = c !== null && c === String(i + 1) ? 'key' : '';
+      b.setAttribute('aria-label', t('प्रश्न ', 'Question ') + n(q) + t(', पर्याय ', ', option ') + n(i + 1) +
+        (b.className ? t(', बरोबर उत्तर', ', right answer') : ''));
+    });
+    row.querySelector('b').textContent = n(q);
+    row.querySelector('.tag').textContent = c === null ? '' : c === '#' ? t('रद्द', 'Cancelled') : !a ? t('सोडला', 'Skipped') :
+      String(a) === c ? t('बरोबर', 'Right') : t('चूक', 'Wrong');
+  }
+  function paintAll() { rows.forEach(function (r, i) { paint(r, i + 1); }); }
+  function bar() {
+    $('count').textContent = n(count()) + ' / ' + n(P.n) + t(' भरले', ' marked');
+    $('go').textContent = KEY ? t('गुण पहा', 'See score') : t('उत्तरे जतन करा', 'Save answers');
+  }
+  function result() {
+    shown = true; paintAll(); $('result').hidden = false;
+    if (!KEY) {
+      $('resTitle').textContent = t('तुमची उत्तरे या फोनमध्ये जतन झाली आहेत', 'Your answers are saved on this phone');
+      $('marks').textContent = n(count()) + t(' उत्तरे भरली', ' answers marked');
+      $('cells').hidden = true; $('share').hidden = true;
+      $('resNote').textContent = t('एमपीएससीची अधिकृत उत्तरतालिका आल्यावर याच फोनवर, याच ब्राउझरमध्ये हे पान पुन्हा उघडा. तुमचे गुण येथे दिसतील. ब्राउझरची साठवलेली माहिती पुसू नका.',
+        'When MPSC publishes the official key, open this page again on this phone, in the same browser. Your score will be here. Do not clear the browser data.');
+    } else {
+      var r = calc();
+      $('cells').hidden = false; $('share').hidden = false;
+      $('resTitle').textContent = t('तुमचे अंदाजे गुण', 'Your estimated score') + ' · ' + t('संच ', 'Set ') + state.set;
+      $('marks').textContent = n(r.marks) + ' / ' + n(r.max);
+      $('cells').innerHTML = '';
+      [[r.ok, t('बरोबर', 'Right')], [r.bad, t('चूक', 'Wrong')], [r.skip, t('सोडलेले', 'Skipped')], [r.off, t('रद्द प्रश्न', 'Cancelled')]].forEach(function (x) {
+        var d = document.createElement('div'), b = document.createElement('b');
+        b.textContent = n(x[0]); d.appendChild(b); d.appendChild(document.createTextNode(x[1])); $('cells').appendChild(d);
+      });
+      var day = KEY.date.split('-').reverse().join('-');
+      $('resNote').textContent = (KEY.kind === 'final'
+        ? t('एमपीएससीच्या अंतिम उत्तरतालिकेनुसार (', "From MPSC's final answer key (") + n(day) + ').'
+        : t('एमपीएससीच्या पहिल्या उत्तरतालिकेनुसार (', "From MPSC's first answer key (") + n(day) +
+          t('). अंतिम उत्तरतालिकेत बदल होऊ शकतो.', '). The final key can be different.')) +
+        t(' चुकीच्या उत्तराला ', ' Each wrong answer: -') + n(P.neg) + t(' गुण वजा; रद्द प्रश्न मोजलेले नाहीत.', ' marks. Cancelled questions are not counted.');
+      $('share').textContent = t('गुण शेअर करा', 'Share my score');
+    }
+    $('app').textContent = t('ॲपमध्ये मोफत सराव करा', 'Practise free in the app');
+    $('appNote').textContent = KEY
+      ? t('महा परीक्षा तयारी ॲपमध्ये मराठी व इंग्रजीत १०,०००+ सराव प्रश्न आहेत.', 'The Maha Exam Prep app has 10,000+ practice questions in Marathi and English.')
+      : t('पुढच्या तयारीसाठी महा परीक्षा तयारी ॲपमध्ये १०,०००+ सराव प्रश्न आहेत.', 'For your next step, the Maha Exam Prep app has 10,000+ practice questions.');
+  }
+  function texts() {
+    document.documentElement.lang = mr() ? 'mr' : 'en';
+    $('lang').textContent = mr() ? 'English' : 'मराठी';
+    $('name').textContent = t(P.mr, P.en);
+    $('sub').textContent = t('परीक्षा: ११ जानेवारी २०२६ · जाहिरात क्र. ', 'Exam: 11 January 2026 · Advt. No. ') + n(P.advt);
+    $('intro').textContent = KEY
+      ? t('तुमची उत्तरे भरा आणि अधिकृत उत्तरतालिकेनुसार गुण लगेच पहा. मोफत, लॉगिन नको.', 'Mark your answers and see your score from the official key at once. Free, no login.')
+      : t('परीक्षेनंतर तुमची उत्तरे येथे भरून ठेवा. अधिकृत उत्तरतालिका आल्यावर येथेच गुण पहा. मोफत, लॉगिन नको.', 'After the exam, mark your answers here. See your score here when the official key is out. Free, no login.');
+    $('setTitle').textContent = t('तुमचा प्रश्नपुस्तिका संच निवडा', 'Choose your question booklet set');
+    $('setHelp').textContent = t('संच (A, B, C, D) प्रश्नपुस्तिकेच्या पहिल्या पानावर असतो.', 'The set (A, B, C, D) is on the first page of the booklet.');
+    $('sheetTitle').textContent = t('तुमची उत्तरे', 'Your answers');
+    $('sheetHelp').textContent = t('चुकून निवडले असल्यास त्याच क्रमांकावर पुन्हा टॅप करा. सोडलेला प्रश्न रिकामा ठेवा.', 'Tap the same number again to remove it. Leave skipped questions empty.');
+    $('clear').textContent = t('सर्व उत्तरे पुसा', 'Clear all answers');
+    $('offTitle').textContent = t('अधिकृत प्रश्नपत्रिका व उत्तरतालिका', 'Official question paper and answer key');
+    $('offPaper').textContent = t('प्रश्नपत्रिका (mpsc.gov.in)', 'Question paper (mpsc.gov.in)');
+    $('offKey').textContent = t('उत्तरतालिका (mpsc.gov.in)', 'Answer key (mpsc.gov.in)');
+    $('offHelp').textContent = t('त्या पानावर जाहिरात क्रमांक शोधा: ', 'Search this advertisement number there: ') + P.advt;
+    document.querySelectorAll('#sets button').forEach(function (b) { b.setAttribute('aria-pressed', b.textContent === state.set ? 'true' : 'false'); });
+    var open = !!state.set;
+    $('sheet').hidden = !open; $('bar').hidden = !open;
+    if (!open) { $('result').hidden = true; shown = false; }
+    paintAll(); bar(); if (shown) result();
+  }
+  var rows = [];
+  for (var q = 1; q <= P.n; q++) (function (q) {
+    var row = document.createElement('div'); row.className = 'row';
+    row.appendChild(document.createElement('b'));
+    var box = document.createElement('div');
+    for (var i = 1; i <= 4; i++) (function (i) {
+      var b = document.createElement('button'); b.type = 'button';
+      b.onclick = function () {
+        if (state.a[q] === i) delete state.a[q]; else state.a[q] = i;
+        if (!save()) $('sheetHelp').textContent = t('या ब्राउझरमध्ये उत्तरे जतन होत नाहीत. खासगी (incognito) टॅब वापरू नका.', 'This browser cannot save your answers. Do not use a private (incognito) tab.');
+        paint(row, q); bar(); if (shown) result();
+      };
+      box.appendChild(b);
+    })(i);
+    row.appendChild(box);
+    var tag = document.createElement('span'); tag.className = 'tag'; row.appendChild(tag);
+    $('rows').appendChild(row); rows.push(row);
+  })(q);
+  ['A', 'B', 'C', 'D'].forEach(function (s) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = s;
+    b.onclick = function () { state.set = s; save(); texts(); };
+    $('sets').appendChild(b);
+  });
+  $('lang').onclick = function () { state.lang = mr() ? 'en' : 'mr'; save(); texts(); };
+  $('go').onclick = function () { result(); $('result').scrollIntoView({ behavior: 'smooth' }); $('result').focus({ preventScroll: true }); };
+  $('clear').onclick = function () {
+    if (!count() || !confirm(t('सर्व उत्तरे पुसायची का?', 'Clear all answers?'))) return;
+    state.a = {}; shown = false; $('result').hidden = true; save(); texts();
+  };
+  $('share').onclick = function () {
+    var r = calc(), text = t(P.mr + ': माझे अंदाजे गुण ' + n(r.marks) + ' / ' + n(r.max) + '. तुमचे गुण तपासा:', P.en + ': my estimated score is ' + r.marks + ' / ' + r.max + '. Check yours:');
+    if (navigator.share) navigator.share({ text: text, url: P.url }).catch(function () {});
+    else window.open('https://wa.me/?text=' + encodeURIComponent(text + ' ' + P.url), '_blank', 'noopener');
+  };
+  texts();
+})();
+</script>
+</body>
+</html>
